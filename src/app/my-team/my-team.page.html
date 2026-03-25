@@ -28,7 +28,7 @@
             </ion-button>
 
             <!-- Team Reports Selection -->
-            <ion-button *ngIf="teamMembers.length && isManager" class="primary-outline-btn team-reports-btn">
+            <!-- <ion-button *ngIf="teamMembers.length && isManager" class="primary-outline-btn team-reports-btn">
                <ion-icon name="bar-chart-outline"></ion-icon>
                <ion-select placeholder="Team Reports" (ionChange)="onReportTypeSelect($event)" interface="popover"
                   toggleIcon="caret-down-outline">
@@ -36,7 +36,7 @@
                   <ion-select-option value="leave">Leave Report</ion-select-option>
                   <ion-select-option value="timesheet">Timesheet Report</ion-select-option>
                </ion-select>
-            </ion-button>
+            </ion-button> -->
             <ion-button (click)="toggleAttendanceView()" *ngIf="teamMembers.length" class="primary-outline-btn">
                <ion-icon [name]="showAttendance ? 'people-outline' : 'calendar-outline'"></ion-icon>
                {{ showAttendance ? 'My Team': 'Team Details' }}
